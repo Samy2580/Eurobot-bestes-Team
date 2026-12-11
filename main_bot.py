@@ -48,6 +48,6 @@ def gegen_uhrzeiger_umdrehung(spr, step, dir, step_count):
         time.sleep_us(1250)
 
 def zwei_meter_fahren(spr, step, dir):
-        uhrzeigerumdrehung(800, step, dir, Anzahl_steps_pro_length)
+        uhrzeiger_umdrehung(800, step, dir, Anzahl_steps_pro_length)
        
 
